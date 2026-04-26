@@ -1,0 +1,14 @@
+{
+  "required" : [ "leadnames" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "leadnames" : {
+      "title" : "leadnames",
+      "description" : "mandatory",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

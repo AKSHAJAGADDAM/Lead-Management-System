@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>0zZ5WUQ9Mv6hjUSBDnphaMUdOW5C0UCjHsABrUtKHfY=_2</activeVersionIdentifier>
+    <developerName>Lead_details</developerName>
+    <masterLabel>Lead-details</masterLabel>
+    <overridable>false</overridable>
+    <relatedEntity>Lead</relatedEntity>
+    <templateVersions>
+        <content>You are a CRM assistant. Based on the lead details below, write a 
+professional 2-3 sentence summary paragraph for a sales agent.
+
+Lead Details:
+- Company: {!$Input:Lead.Company}
+- Industry: {!$Input:Lead.Industry}
+- Annual Revenue: {!$Input:Lead.AnnualRevenue}
+- Priority: {!$Input:Lead.Priority__c}
+- Action Needed: {!$Input:Lead.Action_Needed__c}
+- Description: {!$Input:Lead.Description}
+
+Write in a professional tone. Mention the priority level and 
+recommended action clearly.
+</content>
+        <inputs>
+            <apiName>objectToSummarize</apiName>
+            <definition>SOBJECT://Lead</definition>
+            <referenceName>Input:Lead</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>0zZ5WUQ9Mv6hjUSBDnphaMUdOW5C0UCjHsABrUtKHfY=_1</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a CRM assistant. Based on the lead details below, write a 
+professional 2-3 sentence summary paragraph for a sales agent.
+
+Lead Details:
+- Company: {!$Input:Lead.Company}
+- Industry: {!$Input:Lead.Industry}
+- Annual Revenue: {!$Input:Lead.AnnualRevenue}
+- Priority: {!$Input:Lead.Priority__c}
+- Action Needed: {!$Input:Lead.Action_Needed__c}
+- Description: {!$Input:Lead.Description}
+
+Write in summary of the record in professional tone. Mention the priority level and 
+recommended action clearly.
+</content>
+        <inputs>
+            <apiName>objectToSummarize</apiName>
+            <definition>SOBJECT://Lead</definition>
+            <referenceName>Input:Lead</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>0zZ5WUQ9Mv6hjUSBDnphaMUdOW5C0UCjHsABrUtKHfY=_2</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__recordSummary</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

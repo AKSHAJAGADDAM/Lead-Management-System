@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Creates a Lead in Salesforce using user-provided details such as name, industry, revenue, and description. Automatically assigns priority and action needed based on revenue using flow logic.</description>
+    <developerName>Agent_Create_Lead_Flow</developerName>
+    <invocationTarget>Agent_Create_Lead_Flow</invocationTarget>
+    <invocationTargetType>flow</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+    <localDeveloperName>Agent_Create_Lead_Flow</localDeveloperName>
+    <masterLabel>Agent_Create_Lead_Flow</masterLabel>
+</GenAiFunction>
